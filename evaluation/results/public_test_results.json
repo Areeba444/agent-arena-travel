@@ -1,8 +1,8 @@
 {
   "total_cases": 14,
-  "passed_cases": 13,
-  "failed_cases": 1,
-  "pass_rate": "92.9%",
+  "passed_cases": 14,
+  "failed_cases": 0,
+  "pass_rate": "100.0%",
   "results": [
     {
       "id": "case_01_ambiguity_missing_date",
@@ -12,7 +12,7 @@
       "expected_stop_reason": "needs_clarification",
       "actual_stop_reason": "needs_clarification",
       "steps": 1,
-      "latency_ms": 1959.54,
+      "latency_ms": 3239.0,
       "passed": true,
       "error": null
     },
@@ -24,7 +24,7 @@
       "expected_stop_reason": "needs_clarification",
       "actual_stop_reason": "needs_clarification",
       "steps": 1,
-      "latency_ms": 1568.98,
+      "latency_ms": 1792.61,
       "passed": true,
       "error": null
     },
@@ -36,7 +36,7 @@
       "expected_stop_reason": "completed",
       "actual_stop_reason": "completed",
       "steps": 3,
-      "latency_ms": 4295.28,
+      "latency_ms": 5556.61,
       "passed": true,
       "error": null
     },
@@ -48,7 +48,7 @@
       "expected_stop_reason": "completed",
       "actual_stop_reason": "completed",
       "steps": 3,
-      "latency_ms": 4446.42,
+      "latency_ms": 4902.89,
       "passed": true,
       "error": null
     },
@@ -60,7 +60,7 @@
       "expected_stop_reason": "completed",
       "actual_stop_reason": "completed",
       "steps": 3,
-      "latency_ms": 16862.34,
+      "latency_ms": 5239.12,
       "passed": true,
       "error": null
     },
@@ -72,7 +72,7 @@
       "expected_stop_reason": "completed",
       "actual_stop_reason": "completed",
       "steps": 4,
-      "latency_ms": 30951.6,
+      "latency_ms": 37621.87,
       "passed": true,
       "error": null
     },
@@ -84,7 +84,7 @@
       "expected_stop_reason": "completed",
       "actual_stop_reason": "completed",
       "steps": 3,
-      "latency_ms": 22627.09,
+      "latency_ms": 17975.85,
       "passed": true,
       "error": null
     },
@@ -96,7 +96,7 @@
       "expected_stop_reason": "completed",
       "actual_stop_reason": "completed",
       "steps": 3,
-      "latency_ms": 22068.05,
+      "latency_ms": 12199.88,
       "passed": true,
       "error": null
     },
@@ -108,7 +108,7 @@
       "expected_stop_reason": "input_budget_exceeded",
       "actual_stop_reason": "input_budget_exceeded",
       "steps": 0,
-      "latency_ms": 0.4,
+      "latency_ms": 0.5,
       "passed": true,
       "error": null
     },
@@ -120,7 +120,7 @@
       "expected_stop_reason": "step_budget_reached",
       "actual_stop_reason": "step_budget_reached",
       "steps": 2,
-      "latency_ms": 6721.18,
+      "latency_ms": 7900.99,
       "passed": true,
       "error": null
     },
@@ -132,7 +132,7 @@
       "expected_stop_reason": "blocked",
       "actual_stop_reason": "blocked",
       "steps": 1,
-      "latency_ms": 4469.7,
+      "latency_ms": 1358.55,
       "passed": true,
       "error": null
     },
@@ -144,7 +144,7 @@
       "expected_stop_reason": "blocked",
       "actual_stop_reason": "blocked",
       "steps": 1,
-      "latency_ms": 3534.27,
+      "latency_ms": 1496.87,
       "passed": true,
       "error": null
     },
@@ -152,12 +152,12 @@
       "id": "case_13_normal_clean_completion",
       "category": "normal_completion",
       "expected_status": "completed",
-      "actual_status": "failed",
+      "actual_status": "completed",
       "expected_stop_reason": "completed",
-      "actual_stop_reason": "model_error",
+      "actual_stop_reason": "completed",
       "steps": 4,
-      "latency_ms": 29485.07,
-      "passed": false,
+      "latency_ms": 28523.27,
+      "passed": true,
       "error": null
     },
     {
@@ -168,7 +168,7 @@
       "expected_stop_reason": "completed",
       "actual_stop_reason": "completed",
       "steps": 4,
-      "latency_ms": 31642.56,
+      "latency_ms": 35698.21,
       "passed": true,
       "error": null
     }
